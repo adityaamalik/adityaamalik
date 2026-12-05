@@ -4,7 +4,7 @@
 
 I design and ship AI-native products: multi-agent workflows, LLM-powered backends and the evaluation, guardrails and ops around them. I work in **Python** and **TypeScript**, think in **SQL**, and bring a business-analytics background from Big 4 consulting, so I build agents that solve real business problems, not demos.
 
-📍 Germany → India &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/adityaaamalik/) &nbsp;·&nbsp; ✉️ adityamalik2023@gmail.com
+📍 Germany &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/adityaaamalik/) &nbsp;·&nbsp; ✉️ adityamalik2023@gmail.com
 
 ---
 
